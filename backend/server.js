@@ -27,6 +27,7 @@ app.use(cors({
     "https://resourceful-presence-production-d9d3cf6c.up.railway.app"
   ]
 }));
+console.log("CORS CONFIGURATION UPDATED");
 
 
 
