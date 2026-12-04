@@ -722,7 +722,7 @@ export default function Hero() {
     async function fetchProducts() {
       try {
         const response = await fetch(
-           API_URL = "http://localhost:5000/api/products",
+            API_URL = "https://YOUR-RAILWAY-BACKEND.up.railway.app/api/products",
           { signal: controller.signal }
         );
 
