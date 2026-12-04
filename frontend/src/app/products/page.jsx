@@ -188,7 +188,8 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 
-const API_URL = "http://localhost:5000/api/products";
+// const API_URL = "http://localhost:5000/api/products";
+const API_URL = "https://YOUR-RAILWAY-BACKEND.up.railway.app/api/products";
 
 export default function ProductsPage() {
   const [products, setProducts] = useState([]);
