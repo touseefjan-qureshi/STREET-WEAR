@@ -20,7 +20,13 @@ const port = process.env.PORT || 5000;
 
 app.use(express.json());
 
-app.use(cors());
+// app.use(cors());
+app.use(cors({
+  origin: [
+    "http://localhost:3000",
+    "https://resourceful-presence-production-d9d3cf6c.up.railway.app"
+  ]
+}));
 
 
 
