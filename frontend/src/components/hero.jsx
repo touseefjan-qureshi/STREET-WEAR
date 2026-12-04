@@ -698,6 +698,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+ const API_URL = "https://YOUR-RAILWAY-BACKEND.up.railway.app/api/products";
 
 export default function Hero() {
   const router = useRouter();
